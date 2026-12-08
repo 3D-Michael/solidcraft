@@ -2,10 +2,13 @@
 [Desktop Entry]
 Type=Application
 Name=SolidCraft
+Name[de]=SolidCraft
 Name[ru]=SolidCraft
 GenericName=3D CAD
+GenericName[de]=3D-CAD
 GenericName[ru]=3D САПР
 Comment=Parametric 3D CAD
+Comment[de]=Parametrisches 3D-CAD
 Comment[ru]=Параметрическая 3D САПР
 Exec=solidcraft %f
 TryExec=solidcraft
@@ -15,6 +18,7 @@ StartupNotify=true
 StartupWMClass=io.tangencylabs.solidcraft
 Categories=Graphics;3DGraphics;Engineering;
 Keywords=cad;3d;parametric;sketch;step;stl;modelling;modeling;
+Keywords[de]=cad;3d;parametrisch;skizze;step;stl;modellierung;konstruktion;
 Keywords[ru]=cad;сапр;3d;параметрический;эскиз;step;stl;моделирование;
 MimeType=application/x-solidcraft;application/x-solidcraft-part;application/x-solidcraft-assembly;application/x-solidcraft-drawing;application/x-solidcraft-drawing-template;model/step;model/iges;model/stl;model/3mf;
 # Desktop ids of earlier releases; launchers keep pinned entries across the renames.
